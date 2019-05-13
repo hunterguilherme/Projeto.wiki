@@ -1,1 +1,0 @@
-![gzus](C:\Users\EPRRGLH\Documents\GitHub\Projeto\Projeto.wiki)
